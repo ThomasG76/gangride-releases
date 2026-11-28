@@ -1,0 +1,44 @@
+{
+    "shots": [
+        {
+            "file": "01.jpg",
+            "caption": "Butte des Vignes",
+            "alt": 167
+        },
+        {
+            "file": "02.jpg",
+            "caption": "Saint-Rémy-lès-Chevreuse",
+            "alt": 74
+        },
+        {
+            "file": "03.jpg",
+            "caption": "La Brosse",
+            "alt": 168
+        },
+        {
+            "file": "04.jpg",
+            "caption": "La Ferté",
+            "alt": 171
+        },
+        {
+            "file": "05.jpg",
+            "caption": "Herbouvilliers",
+            "alt": 176
+        },
+        {
+            "file": "06.jpg",
+            "caption": "Doinvilliers",
+            "alt": 161
+        },
+        {
+            "file": "07.jpg",
+            "caption": "Le Mesnil-Sevin",
+            "alt": 164
+        },
+        {
+            "file": "08.jpg",
+            "caption": "Herbouvilliers",
+            "alt": 172
+        }
+    ]
+}

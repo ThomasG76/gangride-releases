@@ -1,0 +1,44 @@
+{
+    "shots": [
+        {
+            "file": "01.jpg",
+            "caption": "Mont Carmel",
+            "alt": 56
+        },
+        {
+            "file": "02.jpg",
+            "caption": "Vatteville-la-Rue",
+            "alt": 9
+        },
+        {
+            "file": "03.jpg",
+            "caption": "Gruchet-le-Valasse",
+            "alt": 45
+        },
+        {
+            "file": "04.jpg",
+            "caption": "Pont du Hode",
+            "alt": 11
+        },
+        {
+            "file": "05.jpg",
+            "caption": "Route des Falaises",
+            "alt": 10
+        },
+        {
+            "file": "06.jpg",
+            "caption": "Grestain",
+            "alt": 12
+        },
+        {
+            "file": "07.jpg",
+            "caption": "Saint-Wandrille-Rançon",
+            "alt": 14
+        },
+        {
+            "file": "08.jpg",
+            "caption": "La Rivière-Saint-Sauveur",
+            "alt": 25
+        }
+    ]
+}

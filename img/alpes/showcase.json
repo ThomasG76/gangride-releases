@@ -1,0 +1,54 @@
+{
+    "shots": [
+        {
+            "file": "01.jpg",
+            "caption": "Col du Galibier",
+            "alt": 2641
+        },
+        {
+            "file": "02.jpg",
+            "caption": "Col de la Croix-de-Fer",
+            "alt": 2067
+        },
+        {
+            "file": "03.jpg",
+            "caption": "Route du Barrage",
+            "alt": 1559
+        },
+        {
+            "file": "04.jpg",
+            "caption": "Cluses",
+            "alt": 482
+        },
+        {
+            "file": "05.jpg",
+            "caption": "La Plantaz",
+            "alt": 690
+        },
+        {
+            "file": "06.jpg",
+            "caption": "Alpe d'Huez puis col de Sarenne",
+            "alt": 1849
+        },
+        {
+            "file": "07.jpg",
+            "caption": "Col du Lautaret",
+            "alt": 2058
+        },
+        {
+            "file": "08.jpg",
+            "caption": "Viaduc de l'Eau d'Olle",
+            "alt": 771
+        },
+        {
+            "file": "09.jpg",
+            "caption": "Le Bourg-d'Oisans",
+            "alt": 718
+        },
+        {
+            "file": "10.jpg",
+            "caption": "Roc du Biolley",
+            "alt": 1642
+        }
+    ]
+}
